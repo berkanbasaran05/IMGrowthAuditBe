@@ -10,6 +10,8 @@ import { AuditQueue } from "./modules/audit/audit.queue.js";
 import { AuditService } from "./modules/audit/audit.service.js";
 import { PublicAuditController } from "./modules/audit/public-audit.controller.js";
 import { PublicAuditService } from "./modules/audit/public-audit.service.js";
+import { PublicContactController } from "./modules/contact/public-contact.controller.js";
+import { PublicContactService } from "./modules/contact/public-contact.service.js";
 import { PublicReportApiController, PublicReportController, SalesController } from "./modules/sales/sales.controller.js";
 import { SalesService } from "./modules/sales/sales.service.js";
 import { GrowthManagerAdminController, OAuthController, PortalController } from "./modules/growth-manager/growth-manager.controller.js";
@@ -34,7 +36,7 @@ import { AssistantService } from "./modules/assistant/assistant.service.js";
 
 @Module({
   // AuditController, "api/:endpoint" yakalayıcısını içeren GrowthController'dan önce kaydedilir.
-  controllers: [HealthController, CrmController, AuditController, PublicAuditController, AssistantController, AssistantUploadController, PublicBusinessReportController, AssistantPanelController, SalesController, PublicReportController, PublicReportApiController, GrowthManagerAdminController, PortalBillingController, PortalController, OAuthController, GeoController, OpsController, PaymentsAdminController, PaymentLinkController, InstagramController, IgMediaController, IgQueueController, IgPanelController, GrowthController],
-  providers: [PrismaService, DatabaseService, CrmService, AuditService, PublicAuditService, AssistantService, AuditQueue, SalesService, GrowthManagerService, GrowthManagerScheduler, GeoService, RetentionService, OpsService, PaymentsService, InstagramService, IgPublisherService, IgPanelService],
+  controllers: [HealthController, CrmController, AuditController, PublicAuditController, PublicContactController, AssistantController, AssistantUploadController, PublicBusinessReportController, AssistantPanelController, SalesController, PublicReportController, PublicReportApiController, GrowthManagerAdminController, PortalBillingController, PortalController, OAuthController, GeoController, OpsController, PaymentsAdminController, PaymentLinkController, InstagramController, IgMediaController, IgQueueController, IgPanelController, GrowthController],
+  providers: [PrismaService, DatabaseService, CrmService, AuditService, PublicAuditService, PublicContactService, AssistantService, AuditQueue, SalesService, GrowthManagerService, GrowthManagerScheduler, GeoService, RetentionService, OpsService, PaymentsService, InstagramService, IgPublisherService, IgPanelService],
 })
 export class AppModule {}
